@@ -1,0 +1,21 @@
+[project]
+name = "llama3-training"
+version = "0.1.0"
+description = "Training pipeline for original LLaMA3 model"
+authors = [ { name = "Student", email = "student@example.com" } ]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+  "torch>=2.0.0",
+  "tensorboard>=2.10.0",
+  "numpy>=1.20.0",
+  "tqdm>=4.64.0",
+  "pyyaml>=6.0"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = ["pytest>=7.0.0","black>=22.0.0","isort>=5.10.0"]
